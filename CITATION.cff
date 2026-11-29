@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+type: software
+title: "Distributed systems: the CAP theorem, Paxos and Raft"
+version: "1.0.0"
+authors:
+  - family-names: "Tuoti"
+    given-names: "Thomas"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/well-noted/distributed-systems-abm"
+# doi: add the DOI here once CoMSES or Zenodo assigns one
+keywords:
+  - "CAP theorem"
+  - "NetLogo"
+  - "Paxos"
+  - "Raft"
+  - "agent-based model"
+  - "distributed systems"
+abstract: "Three teaching models of distributed systems as agent-based models: the CAP theorem, Paxos and Raft, one folder each."
