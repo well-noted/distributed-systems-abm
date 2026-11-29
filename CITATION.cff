@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+type: software
+title: "Paxos"
+version: "1.0.0"
+authors:
+  - family-names: "Tuoti"
+    given-names: "Thomas"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/well-noted/distributed-systems-abm"
+url: "https://github.com/well-noted/distributed-systems-abm/tree/paxos"
+# doi: add the DOI here once CoMSES or Zenodo assigns one
+keywords:
+  - "Paxos"
+  - "distributed systems"
+  - "agent-based model"
+  - "NetLogo"
+abstract: "Paxos as an agent-based teaching model."
