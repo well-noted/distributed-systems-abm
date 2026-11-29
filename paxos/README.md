@@ -4,6 +4,8 @@
 
 This model lives in the distributed-systems-abm repository, in the folder `paxos/` of [`main`](../README.md) and on its `paxos` branch (https://github.com/well-noted/distributed-systems-abm/tree/paxos).
 
+**Run it in your browser:** <https://well-noted.github.io/distributed-systems-abm/#paxos>. The page runs the Paxos model in your browser, with nothing installed, and offline from the downloaded file (`distributed-systems-abm-v1.0.0.html` in the [release](https://github.com/well-noted/distributed-systems-abm/releases/tag/v1.0.0)). It cannot read files or reach the network; **Download model** saves the NetLogo file.
+
 ## How to open
 
 1. Install [NetLogo 7.0.4](https://www.netlogo.org/downloads/archive/7.0.4/) (full GUI; this model is
