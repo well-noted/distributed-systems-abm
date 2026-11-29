@@ -15,7 +15,7 @@ This model lives in the distributed-systems-abm repository, in the folder `cap-t
 
 ## How to cite
 
-Tuoti, T. (2026). *CAP theorem* (version 1.0.0) [NetLogo model]. GitHub: <https://github.com/well-noted/distributed-systems-abm> (folder `cap-theorem/`). DOI: to be added on release.
+Tuoti, T. (2026). *CAP theorem* (version 1.0.0) [NetLogo model]. GitHub: <https://github.com/well-noted/distributed-systems-abm> (folder `cap-theorem/`).
 
 A machine-readable citation is in `../CITATION.cff`. License: GPL-3.0-or-later (see `LICENSE`); data files
 keep their own terms, stated in each `.dictionary.toml` beside them.

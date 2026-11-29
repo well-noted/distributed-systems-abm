@@ -8,7 +8,6 @@ authors:
     given-names: "Thomas"
 license: GPL-3.0-or-later
 repository-code: "https://github.com/well-noted/distributed-systems-abm"
-# doi: add the DOI here once CoMSES or Zenodo assigns one
 keywords:
   - "CAP theorem"
   - "NetLogo"
