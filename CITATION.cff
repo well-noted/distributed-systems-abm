@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+type: software
+title: "Raft"
+version: "1.0.0"
+authors:
+  - family-names: "Tuoti"
+    given-names: "Thomas"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/well-noted/distributed-systems-abm"
+url: "https://github.com/well-noted/distributed-systems-abm/tree/raft"
+# doi: add the DOI here once CoMSES or Zenodo assigns one
+keywords:
+  - "Raft"
+  - "distributed systems"
+  - "agent-based model"
+  - "NetLogo"
+abstract: "Raft as an agent-based teaching model."
