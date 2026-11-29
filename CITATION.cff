@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+type: software
+title: "CAP theorem"
+version: "1.0.0"
+authors:
+  - family-names: "Tuoti"
+    given-names: "Thomas"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/well-noted/distributed-systems-abm"
+url: "https://github.com/well-noted/distributed-systems-abm/tree/cap-theorem"
+# doi: add the DOI here once CoMSES or Zenodo assigns one
+keywords:
+  - "CAP theorem"
+  - "distributed systems"
+  - "agent-based model"
+  - "NetLogo"
+abstract: "The CAP theorem as an agent-based model: a network that splits, and what a distributed system can still promise."
