@@ -9,7 +9,6 @@ authors:
 license: GPL-3.0-or-later
 repository-code: "https://github.com/well-noted/distributed-systems-abm"
 url: "https://github.com/well-noted/distributed-systems-abm/tree/raft"
-# doi: add the DOI here once CoMSES or Zenodo assigns one
 keywords:
   - "Raft"
   - "distributed systems"
