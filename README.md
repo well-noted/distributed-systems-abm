@@ -6,6 +6,8 @@ This model lives in the distributed-systems-abm repository, on its `cap-theorem`
 
 **Run it in your browser:** <https://well-noted.github.io/distributed-systems-abm/#cap-theorem>. The page runs the CAP theorem model in your browser, with nothing installed, and offline from the downloaded file (`distributed-systems-abm-v1.0.0.html` in the [release](https://github.com/well-noted/distributed-systems-abm/releases/tag/v1.0.0)). It cannot read files or reach the network; **Download model** saves the NetLogo file.
 
+**Project page:** <https://well-noted.github.io/distributed-systems-abm/wiki/#CAP%20theorem%20-%20The%20model>. This model's page in the series project page: its pictures, the analysis notebook and the data, with the model running inside it.
+
 ## How to open
 
 1. Install [NetLogo 7.0.4](https://www.netlogo.org/downloads/archive/7.0.4/) (full GUI; this model is
