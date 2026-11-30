@@ -1,12 +1,12 @@
 # CAP theorem
 
-*Version 1.0.0. License: GPL-3.0-or-later. Repository: <https://github.com/well-noted/distributed-systems-abm>.*
+*Version 1.0.0. License: GPL-3.0-or-later. Repository: [well-noted/distributed-systems-abm](https://github.com/well-noted/distributed-systems-abm).*
 
-This model lives in the distributed-systems-abm repository, on its `cap-theorem` branch (https://github.com/well-noted/distributed-systems-abm/tree/cap-theorem). The whole series is on [`main`](https://github.com/well-noted/distributed-systems-abm/tree/main); this branch is for finding the model, and the release zip comes from `main`.
+This model lives in the distributed-systems-abm repository, on its [`cap-theorem` branch](https://github.com/well-noted/distributed-systems-abm/tree/cap-theorem). The whole series is on [`main`](https://github.com/well-noted/distributed-systems-abm/tree/main); this branch is for finding the model, and the release zip comes from `main`.
 
-**Run it in your browser:** <https://well-noted.github.io/distributed-systems-abm/#cap-theorem>. The page runs the CAP theorem model in your browser, with nothing installed, and offline from the downloaded file (`distributed-systems-abm-v1.0.0.html` in the [release](https://github.com/well-noted/distributed-systems-abm/releases/tag/v1.0.0)). It cannot read files or reach the network; **Download model** saves the NetLogo file.
+**[Run it in your browser](https://well-noted.github.io/distributed-systems-abm/#cap-theorem).** The page runs the CAP theorem model in your browser, with nothing installed, and offline from the downloaded file (`distributed-systems-abm-v1.0.0.html` in the [release](https://github.com/well-noted/distributed-systems-abm/releases/tag/v1.0.0)). It cannot read files or reach the network; **Download model** saves the NetLogo file.
 
-**Project page:** <https://well-noted.github.io/distributed-systems-abm/wiki/#CAP%20theorem%20-%20The%20model>. This model's page in the series project page: its pictures, the analysis notebook and the data, with the model running inside it.
+**[Project page](https://well-noted.github.io/distributed-systems-abm/wiki/#CAP%20theorem%20-%20The%20model).** This model's page in the series project page: its pictures, the analysis notebook and the data, with the model running inside it.
 
 ## How to open
 
@@ -17,9 +17,11 @@ This model lives in the distributed-systems-abm repository, on its `cap-theorem`
    and `info/` beside it: the model reads its data files from `data/` and the Info tab shows pictures
    from `info/`.
 
-## How to cite
+## Cite this model
 
-Tuoti, T. (2026). *CAP theorem* (version 1.0.0) [NetLogo model]. GitHub: <https://github.com/well-noted/distributed-systems-abm> (branch `cap-theorem`, tag `cap-theorem-v1.0.0`).
+```
+Tuoti, T. (2026). CAP theorem (version 1.0.0) [NetLogo model]. GitHub: https://github.com/well-noted/distributed-systems-abm (branch cap-theorem, tag cap-theorem-v1.0.0)
+```
 
 A machine-readable citation is in `CITATION.cff`. License: GPL-3.0-or-later (see `LICENSE`); data files
 keep their own terms, stated in each `.dictionary.toml` beside them.
