@@ -6,6 +6,8 @@ Version v1.0.0 | GPL v3 or later | Author: Thomas Tuoti
 
 **Run it in your browser:** <https://well-noted.github.io/distributed-systems-abm/>. The page runs the three models in your browser with nothing to install; pick the model at the top. It also runs offline: download `distributed-systems-abm-v1.0.0.html` from the [release](https://github.com/well-noted/distributed-systems-abm/releases/tag/v1.0.0) and open the file.
 
+**Project page:** <https://well-noted.github.io/distributed-systems-abm/wiki/>. The three models, their pictures, the analysis notebooks and the data in one place, with the models running inside it.
+
 ![A partition and a heal under AP in the CAP model. The two sides drift to different colors (different values of x), then one color wins after healing. Seed 1, cut at tick 80, healed at tick 240. Rendered by NetLogo 7.0.4.](cap-theorem/info/partition-ap.gif)
 
 *CAP: a partition and a heal under AP. The two sides drift to different colors (different values of x), then one color wins after healing. Seed 1, cut at tick 80, healed at tick 240. Rendered by NetLogo 7.0.4.*
